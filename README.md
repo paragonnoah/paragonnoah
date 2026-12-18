@@ -16,6 +16,8 @@ Based in Nairobi, Kenya. Open to cybersecurity, software development and securit
 | **Secure AI Logistics Assistant** | Python application development, prompt-injection testing, tool authorization, customer isolation and trace-based investigation | [Technical case study](case-studies/logistics-ai-security.md) |
 | **AffixWorld** | React/TypeScript application development across accommodation, ride-booking and commerce workflows | [Source and project overview](https://github.com/paragonnoah/affixworld) |
 | **LinguaMarket** | Full-stack language-learning marketplace with learner, tutor and administration workflows | [Source and project overview](https://github.com/paragonnoah/SwaliMarket) |
+| **Smali Patcher** | Python tooling for Android application security research and controlled testing | [Code and usage](https://github.com/paragonnoah/smali_patcher) |
+| **Image Steganography** | Educational Python/Pillow example of least-significant-bit image embedding | [Code and limitations](https://github.com/paragonnoah/mage-based-Steganography-with-Python) |
 
 The logistics work is an independent lab using synthetic data. Its case study describes the implementation and limits; the source repository remains private.
 
